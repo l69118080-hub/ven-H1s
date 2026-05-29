@@ -1,2 +1,5 @@
 # ven-H1s
-a code generator
+
+Run it with:
+
+venv/bin/python ash.py --ui
